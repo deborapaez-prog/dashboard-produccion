@@ -143,26 +143,26 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
 <main>
 
   <div class="alerta-ok">
-    ✅ <strong>S47 cerró (16–21/11) en 1.338,4 kg</strong> (1.231,7 embolsados + 106,7 sin embolsar), 5 de 6 días activos (sábado 21/11 sin producción). Supera el objetivo semanal por 271,2 kg y a S46 por 330,2 kg: 267,7 kg/día vs 201,6 de S46. Lunes 231,6 · martes 261,1 · miércoles 335,5 · jueves 264,6 · viernes 245,6. 45,1% uso (1.338,4 / 2.970 kg de entrada, 198 cajas).
-    <br>🟡 <strong>S48 (23–28/11, en curso):</strong> lunes 23/11 242,8 kg (189,8 embolsados + 53 sin embolsar; 40 cajas), martes 24/11 112,6 kg (12 cajas) y miércoles 25/11 217,2 kg (40 cajas) → 572,6 kg en 3 días (190,9 kg/día). Noviembre va en 3.806,3 kg (S45–S47 + lun–mié S48, sin "sin embolsar").
+    ✅ <strong>S48 cerró (23–28/11) en 572,6 kg</strong> (519,6 embolsados + 53 sin embolsar), 3 de 6 días activos (jueves 26 a sábado 28/11 sin producción). Queda 494,6 kg debajo del objetivo semanal y 765,8 kg debajo de S47: 190,9 kg/día vs 267,7 de S47. Lunes 242,8 · martes 112,6 · miércoles 217,2. 41,5% uso (572,6 / 1.380 kg de entrada, 92 cajas).
+    <br>🟡 <strong>S49 (30/11–05/12):</strong> todavía sin carga en la planilla. Noviembre va en 3.806,3 kg (S45–S48, sin "sin embolsar").
     <br>Acumulado S20–S48: 26.740,5 kg · 41,7% uso general. Objetivo semanal: 1.067,2 kg · por día: 213,4 kg.
   </div>
 
   <div class="kpi-grid">
     <div class="kpi-card">
-      <div class="lbl">Última semana cerrada (S47)</div>
-      <div class="val">1.338,4 <span style="font-size:.85rem;color:#BBBBBB">kg</span></div>
+      <div class="lbl">Última semana cerrada (S48)</div>
+      <div class="val">572,6 <span style="font-size:.85rem;color:#BBBBBB">kg</span></div>
+      <div class="sub">3 días activos de 6 (23–28/11)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="lbl">Semana anterior (S47)</div>
+      <div class="val" style="color:#221F1F">1.338,4 <span style="font-size:.85rem;color:#BBBBBB">kg</span></div>
       <div class="sub">5 días activos de 6 (16–21/11)</div>
     </div>
     <div class="kpi-card">
-      <div class="lbl">Semana anterior (S46)</div>
-      <div class="val" style="color:#221F1F">1.008,2 <span style="font-size:.85rem;color:#BBBBBB">kg</span></div>
-      <div class="sub">5 días activos de 6 (09–14/11)</div>
-    </div>
-    <div class="kpi-card">
-      <div class="lbl">kg/día S47 vs S46</div>
-      <div class="val" style="color:#33A392">267,7</div>
-      <div class="sub">vs 201,6 kg/día S46</div>
+      <div class="lbl">kg/día S48 vs S47</div>
+      <div class="val" style="color:#EF402F">190,9</div>
+      <div class="sub">vs 267,7 kg/día S47</div>
     </div>
     <div class="kpi-card">
       <div class="lbl">Acumulado total</div>
@@ -170,9 +170,9 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
       <div class="sub">S20–S48</div>
     </div>
     <div class="kpi-card">
-      <div class="lbl">% uso S47</div>
-      <div class="val">45,1 <span style="font-size:.85rem;color:#BBBBBB">%</span></div>
-      <div class="sub">1.338,4 / 2970 kg entrada (198 cajas)</div>
+      <div class="lbl">% uso S48</div>
+      <div class="val">41,5 <span style="font-size:.85rem;color:#BBBBBB">%</span></div>
+      <div class="sub">572,6 / 1380 kg entrada (92 cajas)</div>
     </div>
     <div class="kpi-card">
       <div class="lbl">% uso general</div>
@@ -189,7 +189,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
   <div class="card">
     <h2>📆 Evolución mensual — kg producidos totales</h2>
     <div class="chart-wrap"><canvas id="chartMensual"></canvas></div>
-    <div style="font-size:0.75rem;color:#BBBBBB;margin-top:10px;">Fuente: pestaña "análisis mensual" de la planilla Trucha (suma de Tiras + cortes + tiras unidas + cubos por mes; no incluye "sin embolsar"). Las semanas van de lunes a sábado y no calzan justo con el calendario, así que cada mes agrupa una cantidad distinta: Mayo 3 semanas (S20–S22), Junio 4 (S23–S26), Julio 5 (S27–S31) — S31 cerró el 01/08, así que Julio ya está completo —, Agosto 4 (S32–S35) — S35 cerró el 29/08, así que Agosto también está completo — y Septiembre 5 (S36–S40) — S40 (28/09–03/10) cuenta entera para septiembre, como en la planilla — y Octubre arranca con S41 (05–10/10, cerrada), S42 (12–17/10, cerrada), S43 (19–24/10, cerrada) y S44 (26–31/10, cerrada), así que Octubre también está completo. Noviembre arranca con S45 (02–07/11, cerrada), S46 (09–14/11, cerrada), S47 (16–21/11, cerrada) y S48 (23–28/11, en curso).</div>
+    <div style="font-size:0.75rem;color:#BBBBBB;margin-top:10px;">Fuente: pestaña "análisis mensual" de la planilla Trucha (suma de Tiras + cortes + tiras unidas + cubos por mes; no incluye "sin embolsar"). Las semanas van de lunes a sábado y no calzan justo con el calendario, así que cada mes agrupa una cantidad distinta: Mayo 3 semanas (S20–S22), Junio 4 (S23–S26), Julio 5 (S27–S31) — S31 cerró el 01/08, así que Julio ya está completo —, Agosto 4 (S32–S35) — S35 cerró el 29/08, así que Agosto también está completo — y Septiembre 5 (S36–S40) — S40 (28/09–03/10) cuenta entera para septiembre, como en la planilla — y Octubre arranca con S41 (05–10/10, cerrada), S42 (12–17/10, cerrada), S43 (19–24/10, cerrada) y S44 (26–31/10, cerrada), así que Octubre también está completo. Noviembre arranca con S45 (02–07/11, cerrada), S46 (09–14/11, cerrada), S47 (16–21/11, cerrada) y S48 (23–28/11, cerrada).</div>
   </div>
 
   <div class="card">
@@ -224,7 +224,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
         <option value="25">S45 — 02–07/11</option>
         <option value="26">S46 — 09–14/11</option>
         <option value="27">S47 — 16–21/11</option>
-        <option value="28" selected>S48 — 23–28/11 (en curso)</option>
+        <option value="28" selected>S48 — 23–28/11</option>
       </select>
     </h2>
     <div class="chart-wrap"><canvas id="chartDiario"></canvas></div>
@@ -263,7 +263,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
         <option value="25">S45 — 02–07/11</option>
         <option value="26">S46 — 09–14/11</option>
         <option value="27">S47 — 16–21/11</option>
-        <option value="28" selected>S48 — 23–28/11 (en curso)</option>
+        <option value="28" selected>S48 — 23–28/11</option>
       </select>
     </h2>
     <div class="table-wrap"><table id="tablaDetalle"></table></div>
@@ -2201,7 +2201,10 @@ const WEEKS = [
   // 26/11: + miércoles 25/11: 217,2 kg (40 cajas = 600 kg; tiras 8,5 bandejas, cortes 7, tiras rotas 14,4, tiras unidas x2 9,1,
   // cubos 16; sin "sin embolsar"; 36,20% uso) — la nota "se hace langostino" sigue pero el día tiene trucha cargada. Lunes y
   // martes sin cambios. "KG TOTALES" del sheet 519,6 (+ 53 sin embolsar = 572,6). 26/11 en adelante sin carga. isPartial:true.
-  { label:"S48", dateRange:"23–28/11", isPartial:true, total:572.575,
+  // 30/11 — cierre semanal S48: pestaña s48 releída (gviz, Chrome). Lunes a miércoles sin cambios; jueves 26/11 a sábado 28/11
+  // sin producción (0 cajas en la fila resumen "ENTRADA EN CAJAS"). Todos los días con producción tienen kg → isPartial:false.
+  // "KG TOTALES" del sheet 519,6 (+ 53 sin embolsar = 572,6). 92 cajas (1.380 kg). s49 (30/11) todavía sin carga.
+  { label:"S48", dateRange:"23–28/11", isPartial:false, total:572.575,
     daily:[242.78,112.62,217.175,0,0,0],
     dailyByProd:{ "Tiras":[23.275,11.27,20.825,0,0,0], "cortes":[18,12.1,14,0,0,0], "tiras rotas":[26.705,29.4,70.56,0,0,0], "tiras unidas x2":[51.45,22.05,44.59,0,0,0], "cubos":[70.35,37.8,67.2,0,0,0], "sin embolsar":[53,0,0,0,0,0] },
     entradaBandejasDia:[40,12,40,0,0,0], activeDaysCount:3 }
@@ -2337,6 +2340,7 @@ const MESES_TRUCHA = [
   // 24/11: S47 cerrada — + viernes 20/11 (245,6 kg; 40 cajas = 600 kg) → 3.286,8 kg. + S48 en curso: lunes 23/11 (189,8 kg
   // embolsados, sin los 53 "sin embolsar"; 40 cajas) y martes 24/11 (112,6 kg; 12 cajas) → 3.589,2 kg. Entrada 8.805 kg.
   // 26/11: + miércoles 25/11 de S48 (217,2 kg; 40 cajas = 600 kg) → 3.806,3 kg. Entrada 9.405 kg.
+  // 30/11: S48 cerrada sin cambios (jue–sáb sin producción) → 3.806,3 kg. Queda isPartial hasta ver a qué mes asigna el sheet S49 (30/11–05/12).
 { label:"Noviembre", total:3806.3455, entrada:9405, semanas:"S45–S48", cantSemanas:4, isPartial:true }
 ];
 new Chart(document.getElementById("chartMensual").getContext("2d"), {
