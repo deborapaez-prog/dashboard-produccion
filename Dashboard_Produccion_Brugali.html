@@ -125,7 +125,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
       <div style="font-size:0.7rem;font-weight:700;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:0.12em;margin-top:2px;">Dashboard de Producción</div>
     </div>
   </div>
-  <span class="badge">📅 Actualizado: 30/11/2026</span>
+  <span class="badge">📅 Actualizado: 01/12/2026</span>
 </header>
 
 <div class="tab-nav">
@@ -144,8 +144,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
 
   <div class="alerta-ok">
     ✅ <strong>S48 cerró (23–28/11) en 572,6 kg</strong> (519,6 embolsados + 53 sin embolsar), 3 de 6 días activos (jueves 26 a sábado 28/11 sin producción). Queda 494,6 kg debajo del objetivo semanal y 765,8 kg debajo de S47: 190,9 kg/día vs 267,7 de S47. Lunes 242,8 · martes 112,6 · miércoles 217,2. 41,5% uso (572,6 / 1.380 kg de entrada, 92 cajas).
-    <br>🟡 <strong>S49 (30/11–05/12):</strong> todavía sin carga en la planilla. Noviembre va en 3.806,3 kg (S45–S48, sin "sin embolsar").
-    <br>Acumulado S20–S48: 26.740,5 kg · 41,7% uso general. Objetivo semanal: 1.067,2 kg · por día: 213,4 kg.
+    <br>🟡 <strong>S49 (30/11–05/12) en curso:</strong> lunes 30/11 181,4 kg (85,3 embolsados + 96,1 sin embolsar, a confirmar: cargado con coma en la planilla) · 27,5% uso (44 cajas = 660 kg). Noviembre cerró en 3.806,3 kg (S45–S48, sin "sin embolsar").
+    <br>Acumulado S20–S49: 26.921,9 kg · 41,6% uso general. Objetivo semanal: 1.067,2 kg · por día: 213,4 kg.
   </div>
 
   <div class="kpi-grid">
@@ -166,8 +166,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
     </div>
     <div class="kpi-card">
       <div class="lbl">Acumulado total</div>
-      <div class="val" style="color:#1D4856">26.740,5 <span style="font-size:.85rem;color:#BBBBBB">kg</span></div>
-      <div class="sub">S20–S48</div>
+      <div class="val" style="color:#1D4856">26.921,9 <span style="font-size:.85rem;color:#BBBBBB">kg</span></div>
+      <div class="sub">S20–S49 (S49 en curso)</div>
     </div>
     <div class="kpi-card">
       <div class="lbl">% uso S48</div>
@@ -176,8 +176,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
     </div>
     <div class="kpi-card">
       <div class="lbl">% uso general</div>
-      <div class="val">41,7 <span style="font-size:.85rem;color:#BBBBBB">%</span></div>
-      <div class="sub">promedio S20–S48</div>
+      <div class="val">41,6 <span style="font-size:.85rem;color:#BBBBBB">%</span></div>
+      <div class="sub">promedio S20–S49</div>
     </div>
   </div>
 
@@ -224,7 +224,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
         <option value="25">S45 — 02–07/11</option>
         <option value="26">S46 — 09–14/11</option>
         <option value="27">S47 — 16–21/11</option>
-        <option value="28" selected>S48 — 23–28/11</option>
+        <option value="28">S48 — 23–28/11</option>
+        <option value="29" selected>S49 — 30/11–05/12 (en curso)</option>
       </select>
     </h2>
     <div class="chart-wrap"><canvas id="chartDiario"></canvas></div>
@@ -263,7 +264,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
         <option value="25">S45 — 02–07/11</option>
         <option value="26">S46 — 09–14/11</option>
         <option value="27">S47 — 16–21/11</option>
-        <option value="28" selected>S48 — 23–28/11</option>
+        <option value="28">S48 — 23–28/11</option>
+        <option value="29" selected>S49 — 30/11–05/12 (en curso)</option>
       </select>
     </h2>
     <div class="table-wrap"><table id="tablaDetalle"></table></div>
@@ -1741,16 +1743,16 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
       <br><strong>Prom. salidas/sem</strong> y <strong>Semanas de stock</strong>: promedio de salidas a franquicias por semana (S27–S36, las 10 semanas cerradas) y cuántas semanas dura el stock actual a ese ritmo. Menos de 1 semana = riesgo de faltante próximo; más de 8 semanas = posible sobre-stock.
     -->
     <div class="alerta">
-      ⚠️ <strong>Pedido a CP vs. entregado por CP vs. salidas reales a franquicias</strong> (10 productos del CP). Fuentes: "Producción CP" (OCT 26 y NOV 26, releída 30/11) y salidas TOTVS al 27/11 (último movimiento 26/11). S39 a S45 siguen abiertas hasta que Debo confirme el cierre; S47 cerrada el 25/11. S48 todavía no figura en el sheet.
+      ⚠️ <strong>Pedido a CP vs. entregado por CP vs. salidas reales a franquicias</strong> (10 productos del CP). Fuentes: "Producción CP" (OCT 26 y NOV 26, releída 01/12) y salidas TOTVS al 01/12 (último movimiento 30/11). S39 a S45 siguen abiertas hasta que Debo confirme el cierre; S47 cerrada el 25/11. S48 todavía no figura en el sheet.
       <br><strong>% Pedido / Salidas</strong>: 100% = pedido calibrado · &lt;70% pedido corto (riesgo de faltante) · &gt;130% sobre-pedido.
-      <br><strong>Stock actual</strong>: foto TOTVS al 26/11 (CD + CP; Mirizi al 26/11). <strong>Semanas de stock</strong>: stock ÷ promedio de salidas S27–S36 · &lt;1 riesgo de faltante · &gt;8 sobre-stock.
+      <br><strong>Stock actual</strong>: foto TOTVS al 01/12 (CD + CP; Mirizi al 01/12). <strong>Semanas de stock</strong>: stock ÷ promedio de salidas S27–S36 · &lt;1 riesgo de faltante · &gt;8 sobre-stock.
     </div>
 
     <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
       <div class="kpi-card">
         <div class="lbl">Cumplimiento producción (mensual)</div>
         <div class="val" style="color:#33A392">96,0 <span style="font-size:.85rem;color:#BBBBBB">%</span></div>
-        <div class="sub">3.489 / 3.634 u pedidas — OCT 26 cerrado (col. MENSUAL, 02/11). NOV 26 va en 82,2% (3.770 / 4.589 u, releída 30/11)</div>
+        <div class="sub">3.489 / 3.634 u pedidas — OCT 26 cerrado (col. MENSUAL, 02/11). NOV 26 va en 90,5% (4.058 / 4.483 u, releída 01/12)</div>
       </div>
       <div class="kpi-card">
         <div class="lbl">Pedido vs. Salidas</div>
@@ -1832,7 +1834,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
 
     <div class="alerta">
       ⚠️ <strong>Octubre cerró</strong> (S40 a S43, col. MENSUAL de OCT 26 releída el 02/11): 3.489/3.634 u, 96,0%. Septiembre: 4.474/4.665 u, 95,9%.
-      <strong>Noviembre en curso</strong> (col. MENSUAL de NOV 26, releída el 30/11): 3.770/4.589 u, 82,2% — S44 (27/10–02/11) 922/1.028 u, S45 (03–09/11) 1.174/1.298 u, S46 (10–16/11) 852/1.049 u y S47 (17–23/11) 822/1.214 u.
+      <strong>Noviembre en curso</strong> (col. MENSUAL de NOV 26, releída el 01/12): 4.058/4.483 u, 90,5% — S44 (27/10–02/11) 922/1.028 u, S45 (03–09/11) 1.174/1.298 u, S46 (10–16/11) 907/943 u y S47 (17–23/11) 1.055/1.214 u. S48 (24–30/11) todavía sin Pedido ni Entregado en el sheet.
       Fuente: "Producción CP", pestañas mensuales ENE 26 a NOV 26.
     </div>
 
@@ -1864,7 +1866,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
         </div>
         <div style="display:flex;gap:12px;align-items:flex-start;padding:10px 12px;background:#fff5f5;border-radius:8px;">
           <span style="font-size:1rem;flex-shrink:0">🚨</span>
-          <div><div style="font-size:0.85rem;font-weight:700;color:#221F1F;">S47 (17–23/11) tiene el cumplimiento más bajo de producción entre las semanas cerradas: 67,7%</div><div style="font-size:0.78rem;color:#999999;margin-top:2px;">Se pidieron 1.214 u y CP entregó 822. La caída se concentra en Langostinos Rebozados 32,0% (80/250), Corte de Trucha 45,0% (45/100), Tira de Trucha 47,4% (64/135) y Reducción de Teriyaki 55,6% (139/250) — Pollo Teriyaki y Cubos completaron el 100%, Tamago lo superó (119/70, 170%), Salsa Naranja 90,0%, Vinagreta 88,7% y Pasta de Honey 84,4%. Puede subir si CP sigue completando entregas. La anterior más floja era S46 (10–16/11): 81,2%, 852/1.049 u.</div></div>
+          <div><div style="font-size:0.85rem;font-weight:700;color:#221F1F;">S47 (17–23/11) tiene el cumplimiento más bajo de producción entre las semanas cerradas: 86,9%</div><div style="font-size:0.78rem;color:#999999;margin-top:2px;">Se pidieron 1.214 u y CP entregó 1.055 (subió desde 822 a medida que CP completó entregas). La caída se concentra en Tira de Trucha 53,3% (72/135), Corte de Trucha 62,0% (62/100) y Reducción de Teriyaki 70,8% (177/250) — Langostinos, Pollo Teriyaki y Cubos completaron el 100%, Tamago lo superó (119/70, 170%), Salsa Naranja 90,0%, Vinagreta 88,7% y Pasta de Honey 84,4%. Le sigue S28 (07–13/07): 88,0%. S46 (10–16/11) quedó en 96,2% (907/943 u).</div></div>
         </div>
         <div style="display:flex;gap:12px;align-items:flex-start;padding:10px 12px;background:#fffbeb;border-radius:8px;">
           <span style="font-size:1rem;flex-shrink:0">🥗</span>
@@ -2207,7 +2209,15 @@ const WEEKS = [
   { label:"S48", dateRange:"23–28/11", isPartial:false, total:572.575,
     daily:[242.78,112.62,217.175,0,0,0],
     dailyByProd:{ "Tiras":[23.275,11.27,20.825,0,0,0], "cortes":[18,12.1,14,0,0,0], "tiras rotas":[26.705,29.4,70.56,0,0,0], "tiras unidas x2":[51.45,22.05,44.59,0,0,0], "cubos":[70.35,37.8,67.2,0,0,0], "sin embolsar":[53,0,0,0,0,0] },
-    entradaBandejasDia:[40,12,40,0,0,0], activeDaysCount:3 }
+    entradaBandejasDia:[40,12,40,0,0,0], activeDaysCount:3 },
+  // S49 (30/11–05/12) — 01/12: pestaña s49 (gviz, texto Chrome). Lunes 30/11: 44 cajas (660 kg); tiras 11 bandejas (26,95 kg),
+  // cortes 12 (24), tiras unidas x2 7 (34,3); tiras rotas y cubos vacíos → 85,25 kg embolsados. "Sin embolsar" cargado como
+  // "96,135" (con coma — la hoja pide punto y la fila resumen lo toma como 0,0); se interpreta 96,135 kg → 181,4 kg. A confirmar
+  // por Debo. Martes 01/12 en adelante sin carga. isPartial:true.
+  { label:"S49", dateRange:"30/11–05/12", isPartial:true, total:181.385,
+    daily:[181.385,0,0,0,0,0],
+    dailyByProd:{ "Tiras":[26.95,0,0,0,0,0], "cortes":[24,0,0,0,0,0], "tiras rotas":[0,0,0,0,0,0], "tiras unidas x2":[34.3,0,0,0,0,0], "cubos":[0,0,0,0,0,0], "sin embolsar":[96.135,0,0,0,0,0] },
+    entradaBandejasDia:[44,0,0,0,0,0], activeDaysCount:1 }
 ];
 
 // 29/09 (pedido de Debo): desde S39 el sheet separa "tiras rotas" y "tiras unidas x2" — se muestran como
@@ -2341,7 +2351,11 @@ const MESES_TRUCHA = [
   // embolsados, sin los 53 "sin embolsar"; 40 cajas) y martes 24/11 (112,6 kg; 12 cajas) → 3.589,2 kg. Entrada 8.805 kg.
   // 26/11: + miércoles 25/11 de S48 (217,2 kg; 40 cajas = 600 kg) → 3.806,3 kg. Entrada 9.405 kg.
   // 30/11: S48 cerrada sin cambios (jue–sáb sin producción) → 3.806,3 kg. Queda isPartial hasta ver a qué mes asigna el sheet S49 (30/11–05/12).
-{ label:"Noviembre", total:3806.3455, entrada:9405, semanas:"S45–S48", cantSemanas:4, isPartial:true }
+  // 01/12: "análisis mensual" del sheet pone S49 bajo DICIEMBRE → Noviembre cerrado en S45–S48 (isPartial:false).
+{ label:"Noviembre", total:3806.3455, entrada:9405, semanas:"S45–S48", cantSemanas:4, isPartial:false },
+  // 01/12: Diciembre arranca con S49 en curso (va entera a diciembre según "análisis mensual"): lunes 30/11 85,25 kg embolsados,
+  // sin los 96,1 kg "sin embolsar" (misma convención que noviembre); 44 cajas = 660 kg.
+{ label:"Diciembre", total:85.25, entrada:660, semanas:"S49", cantSemanas:1, isPartial:true }
 ];
 new Chart(document.getElementById("chartMensual").getContext("2d"), {
   type:"bar",
@@ -2372,7 +2386,7 @@ function initDiario(wi) {
   });
 }
 document.getElementById("selDiario").addEventListener("change", function(){ initDiario(+this.value); });
-initDiario(28);
+initDiario(29);
 
 function buildTabla(wi) {
   const w = WEEKS[wi];
@@ -2400,7 +2414,7 @@ function buildTabla(wi) {
   t.innerHTML = h;
 }
 document.getElementById("selTabla").addEventListener("change", function(){ buildTabla(+this.value); });
-buildTabla(28);
+buildTabla(29);
 
 // ═══════════════════════════ LANGOSTINO ══════════════════════════════
 // ═══════════════════════ CALCULADORA DE INSUMOS (RECETAS) ═══════════════════════
@@ -3412,9 +3426,11 @@ const CUMPL_WEEKS = [
   // 20/11: NOV 26 releída — el sheet revisa a la baja el Pedido de Tamago 200→70 (se aplica: Pedido sigue al sheet) →
   // 852 / 1.081 u (78,8%). Entregado sin cambios.
   // 24/11: NOV 26 releída — Pedido de Corte 72→40 (revisión a la baja del sheet, se aplica) → 852 / 1.049 u (81,2%).
+  // 01/12: NOV 26 releída — Pedido baja: Pollo 110→54, Vinagreta 150→100 (se aplica). Entregado sube: Corte 35→49, Cubos 34→45,
+  // Pollo 41→54, Tira 95→112 → 907 / 943 u (96,2%).
   { label:"S46", dateRange:"10–16/11", isPartial:false,
-    pedido:   { "CORTE DE TRUCHA":40, "CUBOS DE TRUCHA":60, "LANGOSTINOS REBOZADOS":164, "PASTA DE HONEY":45, "POLLO TERIYAKI":110, "REDUCCIÓN DE TERIYAKI":250, "SALSA NARANJA Y MIEL":40, "TAMAGO":70, "TIRA DE TRUCHA":120, "VINAGRETA":150 },
-    entregado:{ "CORTE DE TRUCHA":35, "CUBOS DE TRUCHA":34, "LANGOSTINOS REBOZADOS":164, "PASTA DE HONEY":34, "POLLO TERIYAKI":41, "REDUCCIÓN DE TERIYAKI":247, "SALSA NARANJA Y MIEL":40, "TAMAGO":69, "TIRA DE TRUCHA":95, "VINAGRETA":93 },
+    pedido:   { "CORTE DE TRUCHA":40, "CUBOS DE TRUCHA":60, "LANGOSTINOS REBOZADOS":164, "PASTA DE HONEY":45, "POLLO TERIYAKI":54, "REDUCCIÓN DE TERIYAKI":250, "SALSA NARANJA Y MIEL":40, "TAMAGO":70, "TIRA DE TRUCHA":120, "VINAGRETA":100 },
+    entregado:{ "CORTE DE TRUCHA":49, "CUBOS DE TRUCHA":45, "LANGOSTINOS REBOZADOS":164, "PASTA DE HONEY":34, "POLLO TERIYAKI":54, "REDUCCIÓN DE TERIYAKI":247, "SALSA NARANJA Y MIEL":40, "TAMAGO":69, "TIRA DE TRUCHA":112, "VINAGRETA":93 },
     salidas:  { "CORTE DE TRUCHA":77, "CUBOS DE TRUCHA":47, "LANGOSTINOS REBOZADOS":255, "PASTA DE HONEY":60, "POLLO TERIYAKI":129, "REDUCCIÓN DE TERIYAKI":220, "SALSA NARANJA Y MIEL":37, "TAMAGO":284, "TIRA DE TRUCHA":125, "VINAGRETA":201 } },
   // S47 — 18/11 (cierre semanal S46): NOV 26, bloque "17/11/2026 al 23/11" (S47 = 17–23/11, martes a lunes). Solo trae Pedido
   // (1.384 u); Entregado todavía vacío → se carga en 0. Salidas con "salidas al 181126.xml": solo 17/11 (239 u). isPartial:true.
@@ -3430,9 +3446,13 @@ const CUMPL_WEEKS = [
   // Tamago 119, Tira 64, Vinagreta 181 → 822 / 1.214 u (67,7%). Pedido sin cambios. isPartial:false (cerrada). Salidas con
   // "salidas al 251126.xml": + 20/11 (101 u) y 23/11 (290 u) → 971 u (17–19/11 re-sumados coinciden al u: 580). 24/11 (100 u)
   // queda para S48, que todavía no se agrega (5to bloque de NOV 26 sin Pedido).
+  // 01/12 (martes, reintento cierre S48): NOV 26 releída — Entregado de S47 sigue subiendo: Corte 45→62, Langostinos 80→250,
+  // Reducción 139→177, Tira 64→72 → 1.055 / 1.214 u (86,9%). Pedido sin cambios. 5to bloque (S48, 24–30/11) sigue sin Pedido ni
+  // Entregado → S48 no se agrega; se reintenta el miércoles 02/12. Salidas de S48 ya disponibles en "salidas al 011226.xml"
+  // (24/11 100, 25/11 323, 26/11 332, 27/11 173, 30/11 283 = 1.211 u; 02–26/11 re-sumados coinciden al u por día).
   { label:"S47", dateRange:"17–23/11", isPartial:false,
     pedido:   { "CORTE DE TRUCHA":100, "CUBOS DE TRUCHA":10, "LANGOSTINOS REBOZADOS":250, "PASTA DE HONEY":45, "POLLO TERIYAKI":110, "REDUCCIÓN DE TERIYAKI":250, "SALSA NARANJA Y MIEL":40, "TAMAGO":70, "TIRA DE TRUCHA":135, "VINAGRETA":204 },
-    entregado:{ "CORTE DE TRUCHA":45, "CUBOS DE TRUCHA":10, "LANGOSTINOS REBOZADOS":80, "PASTA DE HONEY":38, "POLLO TERIYAKI":110, "REDUCCIÓN DE TERIYAKI":139, "SALSA NARANJA Y MIEL":36, "TAMAGO":119, "TIRA DE TRUCHA":64, "VINAGRETA":181 },
+    entregado:{ "CORTE DE TRUCHA":62, "CUBOS DE TRUCHA":10, "LANGOSTINOS REBOZADOS":250, "PASTA DE HONEY":38, "POLLO TERIYAKI":110, "REDUCCIÓN DE TERIYAKI":177, "SALSA NARANJA Y MIEL":36, "TAMAGO":119, "TIRA DE TRUCHA":72, "VINAGRETA":181 },
     salidas:  { "CORTE DE TRUCHA":60, "CUBOS DE TRUCHA":33, "LANGOSTINOS REBOZADOS":179, "PASTA DE HONEY":40, "POLLO TERIYAKI":74, "REDUCCIÓN DE TERIYAKI":134, "SALSA NARANJA Y MIEL":22, "TAMAGO":205, "TIRA DE TRUCHA":78, "VINAGRETA":146 } }
 ];
 // 02/11 (a pedido de Debo): se aplican los pedidos revisados del sheet OCT 26 — S40 Pollo 100→58, Tamago 210→150;
@@ -3563,17 +3583,18 @@ const CUMPL_FRANQUICIAS_MES = {
   // 25/11: recalculado con "salidas al 251126.xml" (+ 20/11 101 u, 23/11 290 u y 24/11 100 u -> 3.471 u; 01-19/11 re-sumados
   // coinciden al u: 2.980 u; script validado contra "salidas AL 201126.xml", reproduce la carga anterior sin diferencias).
   // 30/11: recalculado con "salidas al 271126.xml" (+ 25/11 323 u y 26/11 332 u -> 4.126 u; 01-24/11 re-sumados coinciden al u por día: 3.471 u).
+  // 01/12: recalculado con "salidas al 011226.xml" (+ 27/11 173 u y 30/11 283 u -> 4.582 u; 02-26/11 coinciden al u por día, ninguna franquicia baja).
   "NOVIEMBRE": {
-    "CORTE DE TRUCHA": { "NUEVA CORDOBA":15, "NEUQUEN":13, "ROSARIO":11, "SANTA FE":11, "SAN RAFAEL":10, "SAN JUAN":9, "ALTO ALBERDI":8, "JARDIN":8, "COLON":8, "CERRO":8, "SANTA LUCIA":8, "MANANTIALES I":7, "CARLOS PAZ":7, "RECTA":7, "MANANTIALES II":6, "ALTA CORDOBA":6, "SABATTINI":6, "RESIDENCIAL AMERICA":6, "MONSEÑOR":6, "VILLA ALLENDE":6, "TUCUMAN":6, "SALTA":6, "RAFAELA":6, "FORTE MALL":5, "GENERAL PAZ":5, "VILLA MARIA":5, "MENDOZA":5, "GODOY CRUZ":5, "LA RIOJA":5, "JUJUY":5, "RIO IV":4, "YERBA BUENA":4, "RECOLETA":3, "CALERA":3, "NEUQUEN OESTE 2":3, "PALERMO":2, "LOMAS DE ZAMORA":2 },
-    "CUBOS DE TRUCHA": { "ROSARIO":11, "PALERMO":10, "NUEVA CORDOBA":9, "SANTA FE":9, "CERRO":8, "YERBA BUENA":7, "GENERAL PAZ":6, "RECOLETA":6, "RECTA":6, "ALTO ALBERDI":5, "CARLOS PAZ":5, "MENDOZA":5, "TUCUMAN":5, "ALTA CORDOBA":4, "RIO IV":4, "LA RIOJA":4, "SALTA":4, "RAFAELA":4, "MONSEÑOR":3, "COLON":3, "GODOY CRUZ":3, "VILLA ALLENDE":3, "NEUQUEN":3, "JUJUY":3, "MANANTIALES II":2, "MANANTIALES I":2, "JARDIN":2, "RESIDENCIAL AMERICA":2, "VILLA MARIA":2, "SAN RAFAEL":2, "SAN JUAN":2, "LOMAS DE ZAMORA":2, "FORTE MALL":1, "SABATTINI":1, "CALERA":1, "SANTA LUCIA":1, "NEUQUEN OESTE 2":1 },
-    "LANGOSTINOS REBOZADOS": { "NUEVA CORDOBA":56, "CERRO":42, "TUCUMAN":39, "ALTO ALBERDI":35, "GENERAL PAZ":35, "ROSARIO":35, "VILLA ALLENDE":33, "SANTA FE":33, "RECTA":28, "RIO IV":27, "SAN JUAN":25, "MANANTIALES I":23, "ALTA CORDOBA":23, "JARDIN":21, "SABATTINI":21, "COLON":21, "YERBA BUENA":21, "CARLOS PAZ":20, "LA RIOJA":20, "SALTA":19, "RESIDENCIAL AMERICA":18, "VILLA MARIA":18, "MONSEÑOR":18, "SAN RAFAEL":18, "MANANTIALES II":17, "RECOLETA":16, "PALERMO":15, "NEUQUEN":15, "RAFAELA":13, "FORTE MALL":12, "SANTA LUCIA":12, "CALERA":10, "MENDOZA":6, "GODOY CRUZ":6, "LOMAS DE ZAMORA":6, "JUJUY":6, "NEUQUEN OESTE 2":1 },
-    "PASTA DE HONEY": { "ROSARIO":10, "SANTA FE":9, "NEUQUEN":9, "NUEVA CORDOBA":8, "MENDOZA":6, "GODOY CRUZ":6, "SAN RAFAEL":6, "SAN JUAN":6, "SALTA":6, "ALTO ALBERDI":5, "COLON":5, "CERRO":5, "SANTA LUCIA":5, "TUCUMAN":5, "GENERAL PAZ":4, "VILLA MARIA":4, "RECOLETA":4, "VILLA ALLENDE":4, "RIO IV":4, "LA RIOJA":4, "YERBA BUENA":4, "RAFAELA":4, "MANANTIALES II":3, "MANANTIALES I":3, "CARLOS PAZ":3, "JARDIN":3, "ALTA CORDOBA":3, "RESIDENCIAL AMERICA":3, "MONSEÑOR":3, "NEUQUEN OESTE 2":3, "JUJUY":3, "FORTE MALL":2, "SABATTINI":2, "PALERMO":2, "RECTA":2, "CALERA":2, "LOMAS DE ZAMORA":2 },
-    "POLLO TERIYAKI": { "SANTA FE":23, "TUCUMAN":22, "NUEVA CORDOBA":21, "ROSARIO":20, "YERBA BUENA":18, "PALERMO":16, "SALTA":14, "GENERAL PAZ":13, "CERRO":13, "ALTO ALBERDI":12, "RECOLETA":11, "NEUQUEN":11, "RIO IV":10, "SAN JUAN":10, "LA RIOJA":10, "ALTA CORDOBA":9, "MONSEÑOR":8, "RECTA":8, "SANTA LUCIA":8, "CARLOS PAZ":7, "RESIDENCIAL AMERICA":7, "COLON":7, "VILLA ALLENDE":7, "MANANTIALES I":6, "RAFAELA":6, "MANANTIALES II":5, "JARDIN":5, "MENDOZA":5, "SABATTINI":4, "VILLA MARIA":4, "GODOY CRUZ":4, "NEUQUEN OESTE 2":4, "SAN RAFAEL":3, "LOMAS DE ZAMORA":3, "FORTE MALL":2, "CALERA":2, "JUJUY":2 },
-    "REDUCCIÓN DE TERIYAKI": { "PALERMO":40, "SANTA FE":33, "YERBA BUENA":32, "NUEVA CORDOBA":31, "SALTA":31, "ALTO ALBERDI":30, "ROSARIO":28, "TUCUMAN":28, "NEUQUEN":27, "RECOLETA":24, "GENERAL PAZ":22, "CERRO":22, "RIO IV":20, "RAFAELA":20, "RECTA":18, "LA RIOJA":18, "MONSEÑOR":14, "SANTA LUCIA":13, "RESIDENCIAL AMERICA":12, "GODOY CRUZ":12, "SAN JUAN":12, "ALTA CORDOBA":11, "MANANTIALES I":10, "VILLA MARIA":9, "VILLA ALLENDE":9, "SAN RAFAEL":7, "MANANTIALES II":6, "CARLOS PAZ":6, "JARDIN":6, "MENDOZA":6, "LOMAS DE ZAMORA":6, "FORTE MALL":5, "SABATTINI":5, "NEUQUEN OESTE 2":5, "COLON":3, "CALERA":3 },
-    "SALSA NARANJA Y MIEL": { "TUCUMAN":10, "LA RIOJA":8, "SANTA FE":8, "ALTO ALBERDI":6, "NUEVA CORDOBA":6, "SABATTINI":5, "ROSARIO":5, "CERRO":5, "MANANTIALES I":4, "SALTA":4, "RAFAELA":4, "FORTE MALL":3, "VILLA MARIA":3, "RECTA":3, "SANTA LUCIA":3, "JUJUY":3, "CARLOS PAZ":2, "ALTA CORDOBA":2, "RESIDENCIAL AMERICA":2, "SAN RAFAEL":2, "NEUQUEN OESTE 2":2, "LOMAS DE ZAMORA":2, "JARDIN":1, "RECOLETA":1, "COLON":1, "VILLA ALLENDE":1, "CALERA":1, "SAN JUAN":1, "NEUQUEN":1 },
-    "TAMAGO": { "ALTO ALBERDI":44, "RIO IV":41, "TUCUMAN":37, "GENERAL PAZ":36, "CERRO":33, "NEUQUEN":33, "SAN RAFAEL":31, "NUEVA CORDOBA":29, "ALTA CORDOBA":28, "COLON":28, "VILLA ALLENDE":28, "MONSEÑOR":27, "SAN JUAN":27, "SABATTINI":25, "SANTA LUCIA":25, "CARLOS PAZ":24, "MENDOZA":24, "RAFAELA":24, "SALTA":23, "JARDIN":22, "RESIDENCIAL AMERICA":22, "MANANTIALES I":21, "YERBA BUENA":21, "GODOY CRUZ":20, "RECTA":20, "MANANTIALES II":19, "ROSARIO":19, "LA RIOJA":16, "FORTE MALL":14, "VILLA MARIA":13, "SANTA FE":11, "RECOLETA":8, "CALERA":8, "NEUQUEN OESTE 2":8, "JUJUY":8, "LOMAS DE ZAMORA":7 },
-    "TIRA DE TRUCHA": { "NUEVA CORDOBA":22, "SANTA FE":22, "ROSARIO":20, "ALTO ALBERDI":16, "SAN JUAN":14, "RIO IV":13, "GENERAL PAZ":11, "COLON":11, "CERRO":11, "SAN RAFAEL":11, "NEUQUEN":11, "CARLOS PAZ":10, "RECOLETA":10, "ALTA CORDOBA":9, "VILLA MARIA":9, "VILLA ALLENDE":9, "TUCUMAN":9, "SALTA":9, "MONSEÑOR":8, "RECTA":8, "SANTA LUCIA":8, "YERBA BUENA":8, "RAFAELA":8, "JARDIN":7, "SABATTINI":7, "RESIDENCIAL AMERICA":7, "LA RIOJA":7, "MANANTIALES II":6, "MANANTIALES I":6, "PALERMO":6, "MENDOZA":6, "JUJUY":6, "NEUQUEN OESTE 2":5, "FORTE MALL":4, "GODOY CRUZ":4, "CALERA":3, "LOMAS DE ZAMORA":3 },
-    "VINAGRETA": { "NUEVA CORDOBA":38, "SANTA FE":38, "ROSARIO":35, "ALTO ALBERDI":29, "TUCUMAN":28, "CERRO":25, "SAN RAFAEL":25, "GENERAL PAZ":22, "RIO IV":22, "PALERMO":20, "YERBA BUENA":20, "RECTA":18, "SAN JUAN":18, "NEUQUEN":18, "SALTA":17, "RECOLETA":16, "ALTA CORDOBA":15, "MONSEÑOR":15, "COLON":15, "VILLA ALLENDE":15, "RAFAELA":14, "CARLOS PAZ":12, "JARDIN":12, "VILLA MARIA":12, "MANANTIALES I":11, "MENDOZA":11, "LA RIOJA":11, "SABATTINI":10, "RESIDENCIAL AMERICA":10, "MANANTIALES II":9, "GODOY CRUZ":9, "SANTA LUCIA":8, "FORTE MALL":6, "LOMAS DE ZAMORA":5, "CALERA":4, "JUJUY":3, "NEUQUEN OESTE 2":2 }
+    "CORTE DE TRUCHA": { "NEUQUEN":28, "NUEVA CORDOBA":16, "ROSARIO":14, "SANTA FE":11, "SAN RAFAEL":10, "SAN JUAN":9, "ALTO ALBERDI":8, "MANANTIALES I":8, "CARLOS PAZ":8, "JARDIN":8, "COLON":8, "CERRO":8, "SANTA LUCIA":8, "NEUQUEN OESTE 2":8, "MANANTIALES II":7, "SABATTINI":7, "VILLA MARIA":7, "RECTA":7, "ALTA CORDOBA":6, "GENERAL PAZ":6, "RESIDENCIAL AMERICA":6, "MONSEÑOR":6, "VILLA ALLENDE":6, "TUCUMAN":6, "SALTA":6, "RAFAELA":6, "FORTE MALL":5, "MENDOZA":5, "GODOY CRUZ":5, "LA RIOJA":5, "JUJUY":5, "RECOLETA":4, "RIO IV":4, "YERBA BUENA":4, "LOMAS DE ZAMORA":4, "PALERMO":3, "CALERA":3 },
+    "CUBOS DE TRUCHA": { "ROSARIO":14, "PALERMO":13, "NUEVA CORDOBA":9, "SANTA FE":9, "RECOLETA":8, "CERRO":8, "NEUQUEN":8, "YERBA BUENA":7, "ALTO ALBERDI":6, "GENERAL PAZ":6, "RECTA":6, "CARLOS PAZ":5, "ALTA CORDOBA":5, "MENDOZA":5, "TUCUMAN":5, "RIO IV":4, "LA RIOJA":4, "SALTA":4, "RAFAELA":4, "MANANTIALES II":3, "MONSEÑOR":3, "COLON":3, "GODOY CRUZ":3, "VILLA ALLENDE":3, "NEUQUEN OESTE 2":3, "LOMAS DE ZAMORA":3, "JUJUY":3, "FORTE MALL":2, "MANANTIALES I":2, "JARDIN":2, "RESIDENCIAL AMERICA":2, "VILLA MARIA":2, "SAN RAFAEL":2, "SAN JUAN":2, "SABATTINI":1, "CALERA":1, "SANTA LUCIA":1 },
+    "LANGOSTINOS REBOZADOS": { "NUEVA CORDOBA":63, "ROSARIO":44, "CERRO":42, "GENERAL PAZ":40, "TUCUMAN":39, "ALTO ALBERDI":35, "VILLA ALLENDE":33, "SANTA FE":33, "NEUQUEN":29, "RECTA":28, "RIO IV":27, "MANANTIALES I":26, "ALTA CORDOBA":25, "SAN JUAN":25, "JARDIN":23, "SABATTINI":23, "CARLOS PAZ":22, "VILLA MARIA":22, "RESIDENCIAL AMERICA":21, "PALERMO":21, "RECOLETA":21, "COLON":21, "YERBA BUENA":21, "LA RIOJA":20, "MANANTIALES II":19, "SALTA":19, "MONSEÑOR":18, "SAN RAFAEL":18, "FORTE MALL":14, "RAFAELA":13, "SANTA LUCIA":12, "CALERA":10, "LOMAS DE ZAMORA":7, "MENDOZA":6, "GODOY CRUZ":6, "JUJUY":6, "NEUQUEN OESTE 2":4 },
+    "PASTA DE HONEY": { "NEUQUEN":14, "ROSARIO":12, "NUEVA CORDOBA":9, "SANTA FE":9, "MENDOZA":6, "GODOY CRUZ":6, "SAN RAFAEL":6, "SAN JUAN":6, "SALTA":6, "NEUQUEN OESTE 2":6, "ALTO ALBERDI":5, "GENERAL PAZ":5, "VILLA MARIA":5, "COLON":5, "CERRO":5, "SANTA LUCIA":5, "TUCUMAN":5, "MANANTIALES I":4, "CARLOS PAZ":4, "ALTA CORDOBA":4, "RECOLETA":4, "VILLA ALLENDE":4, "RIO IV":4, "LA RIOJA":4, "YERBA BUENA":4, "RAFAELA":4, "MANANTIALES II":3, "FORTE MALL":3, "JARDIN":3, "SABATTINI":3, "RESIDENCIAL AMERICA":3, "PALERMO":3, "MONSEÑOR":3, "LOMAS DE ZAMORA":3, "JUJUY":3, "RECTA":2, "CALERA":2 },
+    "POLLO TERIYAKI": { "ROSARIO":25, "SANTA FE":23, "NUEVA CORDOBA":22, "PALERMO":22, "TUCUMAN":22, "YERBA BUENA":18, "NEUQUEN":17, "GENERAL PAZ":15, "RECOLETA":14, "SALTA":14, "CERRO":13, "ALTO ALBERDI":12, "ALTA CORDOBA":10, "RIO IV":10, "SAN JUAN":10, "LA RIOJA":10, "NEUQUEN OESTE 2":10, "CARLOS PAZ":8, "MONSEÑOR":8, "RECTA":8, "SANTA LUCIA":8, "MANANTIALES I":7, "RESIDENCIAL AMERICA":7, "COLON":7, "VILLA ALLENDE":7, "JARDIN":6, "RAFAELA":6, "MANANTIALES II":5, "VILLA MARIA":5, "MENDOZA":5, "SABATTINI":4, "GODOY CRUZ":4, "LOMAS DE ZAMORA":4, "SAN RAFAEL":3, "FORTE MALL":2, "CALERA":2, "JUJUY":2 },
+    "REDUCCIÓN DE TERIYAKI": { "PALERMO":55, "NEUQUEN":42, "ROSARIO":36, "NUEVA CORDOBA":33, "SANTA FE":33, "RECOLETA":32, "YERBA BUENA":32, "SALTA":31, "ALTO ALBERDI":30, "TUCUMAN":28, "GENERAL PAZ":24, "CERRO":22, "RIO IV":20, "RAFAELA":20, "RECTA":18, "LA RIOJA":18, "NEUQUEN OESTE 2":15, "MONSEÑOR":14, "MANANTIALES I":13, "SANTA LUCIA":13, "RESIDENCIAL AMERICA":12, "VILLA MARIA":12, "GODOY CRUZ":12, "SAN JUAN":12, "ALTA CORDOBA":11, "JARDIN":10, "VILLA ALLENDE":9, "SABATTINI":8, "CARLOS PAZ":7, "SAN RAFAEL":7, "MANANTIALES II":6, "FORTE MALL":6, "MENDOZA":6, "LOMAS DE ZAMORA":6, "COLON":3, "CALERA":3 },
+    "SALSA NARANJA Y MIEL": { "NEUQUEN":11, "TUCUMAN":10, "NUEVA CORDOBA":8, "LA RIOJA":8, "SANTA FE":8, "NEUQUEN OESTE 2":7, "ALTO ALBERDI":6, "SABATTINI":5, "ROSARIO":5, "CERRO":5, "MANANTIALES I":4, "VILLA MARIA":4, "SALTA":4, "RAFAELA":4, "FORTE MALL":3, "GENERAL PAZ":3, "RECTA":3, "SANTA LUCIA":3, "JUJUY":3, "CARLOS PAZ":2, "ALTA CORDOBA":2, "RESIDENCIAL AMERICA":2, "PALERMO":2, "SAN RAFAEL":2, "LOMAS DE ZAMORA":2, "MANANTIALES II":1, "JARDIN":1, "RECOLETA":1, "COLON":1, "VILLA ALLENDE":1, "CALERA":1, "SAN JUAN":1 },
+    "TAMAGO": { "NEUQUEN":58, "ALTO ALBERDI":44, "RIO IV":41, "GENERAL PAZ":40, "NUEVA CORDOBA":37, "TUCUMAN":37, "ALTA CORDOBA":33, "CERRO":33, "SAN RAFAEL":31, "COLON":28, "VILLA ALLENDE":28, "SABATTINI":27, "RESIDENCIAL AMERICA":27, "MONSEÑOR":27, "SAN JUAN":27, "MANANTIALES I":25, "CARLOS PAZ":25, "SANTA LUCIA":25, "JARDIN":24, "MENDOZA":24, "RAFAELA":24, "SALTA":23, "MANANTIALES II":21, "YERBA BUENA":21, "GODOY CRUZ":20, "RECTA":20, "ROSARIO":19, "NEUQUEN OESTE 2":18, "FORTE MALL":16, "LA RIOJA":16, "VILLA MARIA":13, "SANTA FE":11, "LOMAS DE ZAMORA":9, "RECOLETA":8, "CALERA":8, "JUJUY":8 },
+    "TIRA DE TRUCHA": { "ROSARIO":25, "NEUQUEN":25, "NUEVA CORDOBA":24, "SANTA FE":22, "ALTO ALBERDI":16, "SAN JUAN":14, "RIO IV":13, "GENERAL PAZ":12, "RECOLETA":12, "VILLA MARIA":11, "COLON":11, "CERRO":11, "SAN RAFAEL":11, "CARLOS PAZ":10, "ALTA CORDOBA":10, "PALERMO":9, "VILLA ALLENDE":9, "TUCUMAN":9, "SALTA":9, "JARDIN":8, "SABATTINI":8, "MONSEÑOR":8, "RECTA":8, "SANTA LUCIA":8, "YERBA BUENA":8, "RAFAELA":8, "NEUQUEN OESTE 2":8, "MANANTIALES I":7, "RESIDENCIAL AMERICA":7, "LA RIOJA":7, "MANANTIALES II":6, "MENDOZA":6, "JUJUY":6, "FORTE MALL":5, "GODOY CRUZ":4, "LOMAS DE ZAMORA":4, "CALERA":3 },
+    "VINAGRETA": { "ROSARIO":43, "NUEVA CORDOBA":42, "SANTA FE":38, "PALERMO":30, "NEUQUEN":30, "ALTO ALBERDI":29, "TUCUMAN":28, "GENERAL PAZ":27, "CERRO":25, "SAN RAFAEL":25, "RIO IV":22, "RECOLETA":21, "YERBA BUENA":20, "RECTA":18, "SAN JUAN":18, "ALTA CORDOBA":17, "SALTA":17, "JARDIN":15, "VILLA MARIA":15, "MONSEÑOR":15, "COLON":15, "VILLA ALLENDE":15, "RAFAELA":14, "MANANTIALES I":13, "CARLOS PAZ":13, "RESIDENCIAL AMERICA":12, "MENDOZA":11, "LA RIOJA":11, "SABATTINI":10, "MANANTIALES II":9, "GODOY CRUZ":9, "SANTA LUCIA":8, "FORTE MALL":7, "NEUQUEN OESTE 2":7, "LOMAS DE ZAMORA":7, "CALERA":4, "JUJUY":3 }
   }
 };
 
@@ -3765,10 +3786,14 @@ const CUMPL_FRANQUICIAS_MES = {
 // Reducción 248, Salsa Naranja 36, Tamago 109, Tira 4, Vinagreta 209; CP sin saldo en los 10 productos — 1 u de Pollo en D4, no se
 // suma. MI con "stock externo 271126.csv": Cubos 179, Langostinos 200 (era 161), Pollo 20, Tamago 113. Script validado contra
 // "stock al 261126.xml" + "stock externo al 261126.xml" (reproduce la carga anterior).
+// 01/12: reemplazado entero con "stock al 011226.xml" — CD: Corte 44, Cubos 33, Langostinos 106, Pasta Honey 37, Pollo 61,
+// Reducción 301, Salsa Naranja 27, Tamago 73, Tira 20, Vinagreta 158; CP: Corte 33, Cubos 28, Langostinos 4, Pasta Honey 47,
+// Pollo 2, Tamago 31, Vinagreta 20. MI con "stock externo al 011226.xml": Cubos 179, Langostinos 64 (era 200), Pollo 56 (era 20),
+// Tamago 110 (era 113). Script validado contra "stock al 271126.xml" + "stock externo 271126.csv" (reproduce la carga anterior).
 const CUMPL_STOCK = {
-  "CORTE DE TRUCHA":76, "CUBOS DE TRUCHA":226, "LANGOSTINOS REBOZADOS":225, "PASTA DE HONEY":49,
-  "POLLO TERIYAKI":142, "REDUCCIÓN DE TERIYAKI":248, "SALSA NARANJA Y MIEL":36, "TAMAGO":222,
-  "TIRA DE TRUCHA":4, "VINAGRETA":209
+  "CORTE DE TRUCHA":77, "CUBOS DE TRUCHA":240, "LANGOSTINOS REBOZADOS":174, "PASTA DE HONEY":84,
+  "POLLO TERIYAKI":119, "REDUCCIÓN DE TERIYAKI":301, "SALSA NARANJA Y MIEL":27, "TAMAGO":214,
+  "TIRA DE TRUCHA":20, "VINAGRETA":178
 };
 
 // Pedido/Entregado MENSUAL por producto, ene–ago 2026 (fuente: "Producción CP", pestañas JULIO 26 y
@@ -3919,19 +3944,21 @@ const CUMPL_STOCK = {
 // Vinagreta 416→597 → 3.770 / 4.599 = 82,0%.
 // 30/11: col. MENSUAL de NOV 26 releída — Pedido de Pollo 440→430 (revisión a la baja, se aplica) → 4.589 u. Entregado sin
 // cambios → 3.770 / 4.589 = 82,2%.
+// 01/12: col. MENSUAL de NOV 26 releída — Pedido baja: Pollo 430→374, Vinagreta 704→654 (se aplica) → 4.483 u. Entregado sube:
+// Corte 205→236, Cubos 132→143, Langostinos 751→921, Pollo 332→345, Reducción 791→829, Tira 334→359 → 4.058 / 4.483 = 90,5%.
 const CUMPL_MESES = ["ENE 26","FEB 26","MAR 26","ABR 26","MAY 26","JUN 26","JUL 26","AGO 26","SEP 26","OCT 26","NOV 26"];
 const CUMPL_MES_PARCIAL = [false,false,false,false,false,false,false,false,false,false,true];
 const CUMPL_MENSUAL = {
-  "CORTE DE TRUCHA":       { pedido:[105,100,228,305,275,237,276,132,147,193,265], entregado:[97,97,210,258,223,214,256,132,146,190,205] },
-  "CUBOS DE TRUCHA":       { pedido:[193,180,218,267,217,184,230,130,140,179,175], entregado:[161,115,139,216,172,133,212,150,140,190,132] },
-  "LANGOSTINOS REBOZADOS": { pedido:[1305,1010,907,562,232,428,510,802,640,595,924], entregado:[1283,1004,847,548,232,481,548,768,683,582,751] },
+  "CORTE DE TRUCHA":       { pedido:[105,100,228,305,275,237,276,132,147,193,265], entregado:[97,97,210,258,223,214,256,132,146,190,236] },
+  "CUBOS DE TRUCHA":       { pedido:[193,180,218,267,217,184,230,130,140,179,175], entregado:[161,115,139,216,172,133,212,150,140,190,143] },
+  "LANGOSTINOS REBOZADOS": { pedido:[1305,1010,907,562,232,428,510,802,640,595,924], entregado:[1283,1004,847,548,232,481,548,768,683,582,921] },
   "PASTA DE HONEY":        { pedido:[90,50,200,215,133,96,284,225,180,153,170], entregado:[127,54,159,208,139,98,265,218,177,141,152] },
-  "POLLO TERIYAKI":        { pedido:[327,300,370,441,321,321,361,259,402,421,430], entregado:[338,323,365,448,339,304,288,249,375,402,332] },
-  "REDUCCIÓN DE TERIYAKI": { pedido:[750,700,590,750,730,655,760,696,698,610,950], entregado:[754,689,591,750,730,644,741,696,673,583,791] },
+  "POLLO TERIYAKI":        { pedido:[327,300,370,441,321,321,361,259,402,421,374], entregado:[338,323,365,448,339,304,288,249,375,402,345] },
+  "REDUCCIÓN DE TERIYAKI": { pedido:[750,700,590,750,730,655,760,696,698,610,950], entregado:[754,689,591,750,730,644,741,696,673,583,829] },
   "SALSA NARANJA Y MIEL":  { pedido:[235,157,30,30,90,100,235,69,140,125,136], entregado:[230,184,30,30,90,128,261,69,117,141,122] },
   "TAMAGO":                { pedido:[915,1080,750,950,300,204,1039,900,1210,511,360], entregado:[929,1132,774,969,300,178,1023,892,1146,491,354] },
-  "TIRA DE TRUCHA":        { pedido:[205,265,307,350,277,293,340,323,491,378,475], entregado:[99,227,248,308,251,246,298,293,431,331,334] },
-  "VINAGRETA":             { pedido:[522,544,534,440,411,574,458,373,612,469,704], entregado:[533,534,490,485,411,541,484,406,586,438,597] }
+  "TIRA DE TRUCHA":        { pedido:[205,265,307,350,277,293,340,323,491,378,475], entregado:[99,227,248,308,251,246,298,293,431,331,359] },
+  "VINAGRETA":             { pedido:[522,544,534,440,411,574,458,373,612,469,654], entregado:[533,534,490,485,411,541,484,406,586,438,597] }
 };
 
 function initCumplimiento() {
@@ -4022,7 +4049,7 @@ function initCumplimiento() {
     AGOSTO: 'Total real despachado del 01 al 31/08/2026, por fecha exacta de la transacción. Fuente: "salidas al 161026.xml", tipo de movimiento "PA".',
     SEPTIEMBRE: 'Total real despachado del 01 al 30/09/2026, por fecha exacta de la transacción. Fuente: "salidas al 161026.xml", tipo de movimiento "PA".',
     OCTUBRE: 'Total real despachado del 01 al 31/10/2026, por fecha exacta de la transacción. Fuente: "salidas al 021126.xml", tipo de movimiento "PA".',
-    NOVIEMBRE: 'Total real despachado desde el 01/11/2026 (mes en curso; por ahora 02 al 26/11), por fecha exacta de la transacción. Fuente: "salidas al 271126.xml", tipo de movimiento "PA".'
+    NOVIEMBRE: 'Total real despachado desde el 01/11/2026 (mes en curso; por ahora 02 al 30/11), por fecha exacta de la transacción. Fuente: "salidas al 011226.xml", tipo de movimiento "PA".'
   };
   function buildTablaFranquicias(prod, mes) {
     document.getElementById("notaFranquicias").textContent = NOTAS_FRANQUICIAS[mes];
