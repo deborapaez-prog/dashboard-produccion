@@ -125,7 +125,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
       <div style="font-size:0.7rem;font-weight:700;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:0.12em;margin-top:2px;">Dashboard de Producción</div>
     </div>
   </div>
-  <span class="badge">📅 Actualizado: 01/12/2026</span>
+  <span class="badge">📅 Actualizado: 02/12/2026</span>
 </header>
 
 <div class="tab-nav">
@@ -1745,7 +1745,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
     <div class="alerta">
       ⚠️ <strong>Pedido a CP vs. entregado por CP vs. salidas reales a franquicias</strong> (10 productos del CP). Fuentes: "Producción CP" (OCT 26 y NOV 26, releída 01/12) y salidas TOTVS al 01/12 (último movimiento 30/11). S39 a S45 siguen abiertas hasta que Debo confirme el cierre; S47 cerrada el 25/11. S48 todavía no figura en el sheet.
       <br><strong>% Pedido / Salidas</strong>: 100% = pedido calibrado · &lt;70% pedido corto (riesgo de faltante) · &gt;130% sobre-pedido.
-      <br><strong>Stock actual</strong>: foto TOTVS al 01/12 (CD + CP; Mirizi al 01/12). <strong>Semanas de stock</strong>: stock ÷ promedio de salidas S27–S36 · &lt;1 riesgo de faltante · &gt;8 sobre-stock.
+      <br><strong>Stock actual</strong>: foto TOTVS al 02/12 (CD + CP; Mirizi al 02/12). <strong>Semanas de stock</strong>: stock ÷ promedio de salidas S27–S36 · &lt;1 riesgo de faltante · &gt;8 sobre-stock.
     </div>
 
     <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
@@ -3450,6 +3450,8 @@ const CUMPL_WEEKS = [
   // Reducción 139→177, Tira 64→72 → 1.055 / 1.214 u (86,9%). Pedido sin cambios. 5to bloque (S48, 24–30/11) sigue sin Pedido ni
   // Entregado → S48 no se agrega; se reintenta el miércoles 02/12. Salidas de S48 ya disponibles en "salidas al 011226.xml"
   // (24/11 100, 25/11 323, 26/11 332, 27/11 173, 30/11 283 = 1.211 u; 02–26/11 re-sumados coinciden al u por día).
+  // 02/12 (miércoles, último reintento cierre S48): Chrome no disponible en la corrida automática → Producción CP sin releer,
+  // S48 sigue sin agregarse ni cerrarse (queda para Debo). "salidas al 021226.xml": 02–30/11 coinciden al u por día; nuevo 01/12 (237 u, S49).
   { label:"S47", dateRange:"17–23/11", isPartial:false,
     pedido:   { "CORTE DE TRUCHA":100, "CUBOS DE TRUCHA":10, "LANGOSTINOS REBOZADOS":250, "PASTA DE HONEY":45, "POLLO TERIYAKI":110, "REDUCCIÓN DE TERIYAKI":250, "SALSA NARANJA Y MIEL":40, "TAMAGO":70, "TIRA DE TRUCHA":135, "VINAGRETA":204 },
     entregado:{ "CORTE DE TRUCHA":62, "CUBOS DE TRUCHA":10, "LANGOSTINOS REBOZADOS":250, "PASTA DE HONEY":38, "POLLO TERIYAKI":110, "REDUCCIÓN DE TERIYAKI":177, "SALSA NARANJA Y MIEL":36, "TAMAGO":119, "TIRA DE TRUCHA":72, "VINAGRETA":181 },
@@ -3790,10 +3792,14 @@ const CUMPL_FRANQUICIAS_MES = {
 // Reducción 301, Salsa Naranja 27, Tamago 73, Tira 20, Vinagreta 158; CP: Corte 33, Cubos 28, Langostinos 4, Pasta Honey 47,
 // Pollo 2, Tamago 31, Vinagreta 20. MI con "stock externo al 011226.xml": Cubos 179, Langostinos 64 (era 200), Pollo 56 (era 20),
 // Tamago 110 (era 113). Script validado contra "stock al 271126.xml" + "stock externo 271126.csv" (reproduce la carga anterior).
+// 02/12: reemplazado entero con "stock al 021226.xml" — CD: Corte 45, Cubos 77, Langostinos 71, Pasta Honey 59, Pollo 152,
+// Reducción 401, Salsa Naranja 23, Tamago 196, Tira 0 (sin saldo), Vinagreta 152; CP: Pasta Honey 12, Salsa Naranja 13,
+// Vinagreta 53. MI con "stock externo al 021226.xml": Cubos 179, Langostinos 64, Pollo 0 (era 56), Tamago 2 (era 110).
+// Script validado contra "stock al 011226.xml" + "stock externo al 011226.xml" (reproduce la carga anterior).
 const CUMPL_STOCK = {
-  "CORTE DE TRUCHA":77, "CUBOS DE TRUCHA":240, "LANGOSTINOS REBOZADOS":174, "PASTA DE HONEY":84,
-  "POLLO TERIYAKI":119, "REDUCCIÓN DE TERIYAKI":301, "SALSA NARANJA Y MIEL":27, "TAMAGO":214,
-  "TIRA DE TRUCHA":20, "VINAGRETA":178
+  "CORTE DE TRUCHA":45, "CUBOS DE TRUCHA":256, "LANGOSTINOS REBOZADOS":135, "PASTA DE HONEY":71,
+  "POLLO TERIYAKI":152, "REDUCCIÓN DE TERIYAKI":401, "SALSA NARANJA Y MIEL":36, "TAMAGO":198,
+  "TIRA DE TRUCHA":0, "VINAGRETA":205
 };
 
 // Pedido/Entregado MENSUAL por producto, ene–ago 2026 (fuente: "Producción CP", pestañas JULIO 26 y
