@@ -1737,9 +1737,9 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
       <br><strong>Prom. salidas/sem</strong> y <strong>Semanas de stock</strong>: promedio de salidas a franquicias por semana (S27–S36, las 10 semanas cerradas) y cuántas semanas dura el stock actual a ese ritmo. Menos de 1 semana = riesgo de faltante próximo; más de 8 semanas = posible sobre-stock.
     -->
     <div class="alerta">
-      ⚠️ <strong>Pedido a CP vs. entregado por CP vs. salidas reales a franquicias</strong> (10 productos del CP). Fuentes: "Producción CP" (OCT 26, NOV 26 y DIC 26; DIC 26 releída 05/12) y salidas TOTVS al 05/12 (último movimiento 04/12). S39 a S45 siguen abiertas hasta que Debo confirme el cierre; S47 cerrada el 25/11. S48 (24–30/11) en curso, tomada del 1er bloque de DIC 26: 674/1.199 u entregadas (56,2%), el sheet todavía se está cargando.
+      ⚠️ <strong>Pedido a CP vs. entregado por CP vs. salidas reales a franquicias</strong> (10 productos del CP). Fuentes: "Producción CP" (OCT 26, NOV 26 y DIC 26; DIC 26 releída 05/12) y salidas TOTVS al 05/12 (último movimiento 04/12). S39 a S45 siguen abiertas hasta que Debo confirme el cierre; S47 cerrada el 25/11. S48 (24–30/11) en curso, tomada del 1er bloque de DIC 26: 674/1.199 u entregadas (56,2%), el sheet todavía se está cargando. S49 (01–07/12) en curso, 2do bloque de DIC 26: pedido 1.244 u, entregado todavía sin cargar; salidas 768 u (01–04/12).
       <br><strong>% Pedido / Salidas</strong>: 100% = pedido calibrado · &lt;70% pedido corto (riesgo de faltante) · &gt;130% sobre-pedido.
-      <br><strong>Stock actual</strong>: foto TOTVS al 05/12 (CD + CP; Mirizi al 04/12). <strong>Semanas de stock</strong>: stock ÷ promedio de salidas S27–S36 · &lt;1 riesgo de faltante · &gt;8 sobre-stock.
+      <br><strong>Stock actual</strong>: foto TOTVS al 05/12 (CD + CP + Mirizi). <strong>Semanas de stock</strong>: stock ÷ promedio de salidas S27–S36 · &lt;1 riesgo de faltante · &gt;8 sobre-stock.
     </div>
 
     <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
@@ -1790,7 +1790,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
           <option value="18">S45 — 03–09/11 (abierta)</option>
           <option value="19">S46 — 10–16/11</option>
           <option value="20">S47 — 17–23/11</option>
-          <option value="21" selected>S48 — 24–30/11 (en curso)</option>
+          <option value="21">S48 — 24–30/11 (en curso)</option>
+          <option value="22" selected>S49 — 01–07/12 (en curso)</option>
         </select>
       </h2>
       <div class="chart-wrap" style="height:320px"><canvas id="chartCumplSemanal"></canvas></div>
@@ -3472,7 +3473,15 @@ const CUMPL_WEEKS = [
   { label:"S48", dateRange:"24–30/11", isPartial:true,
     pedido:   { "CORTE DE TRUCHA":79, "CUBOS DE TRUCHA":10, "LANGOSTINOS REBOZADOS":250, "PASTA DE HONEY":55, "POLLO TERIYAKI":125, "REDUCCIÓN DE TERIYAKI":240, "SALSA NARANJA Y MIEL":40, "TAMAGO":120, "TIRA DE TRUCHA":120, "VINAGRETA":160 },
     entregado:{ "CORTE DE TRUCHA":57, "CUBOS DE TRUCHA":55, "LANGOSTINOS REBOZADOS":4, "PASTA DE HONEY":81, "POLLO TERIYAKI":58, "REDUCCIÓN DE TERIYAKI":157, "SALSA NARANJA Y MIEL":36, "TAMAGO":60, "TIRA DE TRUCHA":93, "VINAGRETA":73 },
-    salidas:  { "CORTE DE TRUCHA":75, "CUBOS DE TRUCHA":50, "LANGOSTINOS REBOZADOS":221, "PASTA DE HONEY":47, "POLLO TERIYAKI":102, "REDUCCIÓN DE TERIYAKI":181, "SALSA NARANJA Y MIEL":43, "TAMAGO":218, "TIRA DE TRUCHA":100, "VINAGRETA":174 } }
+    salidas:  { "CORTE DE TRUCHA":75, "CUBOS DE TRUCHA":50, "LANGOSTINOS REBOZADOS":221, "PASTA DE HONEY":47, "POLLO TERIYAKI":102, "REDUCCIÓN DE TERIYAKI":181, "SALSA NARANJA Y MIEL":43, "TAMAGO":218, "TIRA DE TRUCHA":100, "VINAGRETA":174 } },
+  // S49 — 05/12 (a pedido de Debo): DIC 26, 2do bloque "02/12 al 7/12" (S49 = 01–07/12, martes a lunes, misma convención que S48).
+  // Pedido 1.244 u en los 10 productos (el total del bloque, 1.367, suma además Salsa Teriyaki 5L 23 y Pasta de Trucha 100, que no
+  // son de los 10). Entregado todavía vacío en el sheet → se carga en 0. Salidas con "salidas al 051226.xml": 01/12 237 + 02/12 257 +
+  // 03/12 154 + 04/12 120 = 768 u. isPartial:true.
+  { label:"S49", dateRange:"01–07/12", isPartial:true,
+    pedido:   { "CORTE DE TRUCHA":79, "CUBOS DE TRUCHA":20, "LANGOSTINOS REBOZADOS":250, "PASTA DE HONEY":55, "POLLO TERIYAKI":125, "REDUCCIÓN DE TERIYAKI":245, "SALSA NARANJA Y MIEL":60, "TAMAGO":125, "TIRA DE TRUCHA":125, "VINAGRETA":160 },
+    entregado:{ "CORTE DE TRUCHA":0, "CUBOS DE TRUCHA":0, "LANGOSTINOS REBOZADOS":0, "PASTA DE HONEY":0, "POLLO TERIYAKI":0, "REDUCCIÓN DE TERIYAKI":0, "SALSA NARANJA Y MIEL":0, "TAMAGO":0, "TIRA DE TRUCHA":0, "VINAGRETA":0 },
+    salidas:  { "CORTE DE TRUCHA":50, "CUBOS DE TRUCHA":29, "LANGOSTINOS REBOZADOS":149, "PASTA DE HONEY":31, "POLLO TERIYAKI":56, "REDUCCIÓN DE TERIYAKI":87, "SALSA NARANJA Y MIEL":36, "TAMAGO":163, "TIRA DE TRUCHA":60, "VINAGRETA":107 } }
 ];
 // 02/11 (a pedido de Debo): se aplican los pedidos revisados del sheet OCT 26 — S40 Pollo 100→58, Tamago 210→150;
 // S41 Tamago 210→111, Tira 110→95; S42 Langostinos 250→215, Tamago 150→130, Vinagreta 153→59; S43 Pasta Honey 45→33.
@@ -3820,9 +3829,11 @@ const CUMPL_FRANQUICIAS_MES = {
 // Reducción 375, Salsa Naranja 16, Tamago 87, Tira 3, Vinagreta 185; CP: Reducción 52. OJO: "stock  externo al 051226.xml" trae
 // el stock interno (sucursal 010101, CD/CP, mismos saldos), no el de Mirizi → MI se mantiene del 04/12 (Cubos 179, Pollo 72,
 // Tamago 2), a confirmar por Debo. Script validado contra "stock al 041226.xml" + "stock externo al 041226.xml" (reproduce la carga anterior).
+// 05/12 (2da corrida): Debo volvió a bajar "stock  externo al 051226.xml" (10:14, ahora sí sucursal 010102, depósito MI):
+// Cubos 179, Tamago 2, Pollo 0 (era 72) → Pollo 185→113. Resto sin cambios.
 const CUMPL_STOCK = {
   "CORTE DE TRUCHA":35, "CUBOS DE TRUCHA":238, "LANGOSTINOS REBOZADOS":122, "PASTA DE HONEY":41,
-  "POLLO TERIYAKI":185, "REDUCCIÓN DE TERIYAKI":427, "SALSA NARANJA Y MIEL":16, "TAMAGO":89,
+  "POLLO TERIYAKI":113, "REDUCCIÓN DE TERIYAKI":427, "SALSA NARANJA Y MIEL":16, "TAMAGO":89,
   "TIRA DE TRUCHA":3, "VINAGRETA":185
 };
 
@@ -4010,7 +4021,7 @@ function initCumplimiento() {
     });
   }
   document.getElementById("selCumplSemana").addEventListener("change", function(){ buildCumplSemanal(+this.value); });
-  buildCumplSemanal(21);
+  buildCumplSemanal(22);
 
   // % Pedido/Salidas = pedido / salidas. Mide si lo que se pidió a CP estuvo bien calibrado contra
   // la demanda real de franquicias (salidas), sin importar si el CP llegó a entregarlo o no.
@@ -4067,7 +4078,7 @@ function initCumplimiento() {
     t.innerHTML = h;
   }
   document.getElementById("selCumplSemana").addEventListener("change", function(){ buildTablaCumpl(+this.value); });
-  buildTablaCumpl(21);
+  buildTablaCumpl(22);
 
   // Salidas por franquicia (S27-S32, con filtro opcional por mes calendario)
   const selFranquicia = document.getElementById("selCumplFranquicia");
