@@ -125,7 +125,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
       <div style="font-size:0.7rem;font-weight:700;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:0.12em;margin-top:2px;">Dashboard de Producción</div>
     </div>
   </div>
-  <span class="badge">📅 Actualizado: 07/12/2026</span>
+  <span class="badge">📅 Actualizado: 08/12/2026</span>
 </header>
 
 <div class="tab-nav">
@@ -144,8 +144,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
 
   <div class="alerta-ok">
     ✅ <strong>S49 cerró (30/11–05/12) en 1.512,1 kg</strong> (1.339,4 embolsados + 172,7 sin embolsar), 6 de 6 días activos. Supera el objetivo semanal por 444,9 kg y a S48 por 939,6 kg: 252,0 kg/día vs 190,9 de S48. Lunes 255,2 · martes 254,8 · miércoles 247,6 · jueves 275,3 · viernes 285,6 · sábado 193,7. 45,2% uso (1.512,1 / 3.345 kg de entrada, 223 cajas). Los 96 kg "sin embolsar" del lunes siguen a confirmar (la fila resumen de la planilla no los toma).
-    <br>S50 (07–12/12) todavía sin carga. Noviembre cerró en 3.806,3 kg (S45–S48); diciembre va 1.339,4 kg (S49, sin "sin embolsar").
-    <br>Acumulado S20–S49: 28.252,6 kg · 41,9% uso general. Objetivo semanal: 1.067,2 kg · por día: 213,4 kg.
+    <br>🟡 <strong>S50 (07–12/12) en curso:</strong> lunes 07/12 224,5 kg (sin "sin embolsar") · 37,4% uso (40 cajas = 600 kg). Noviembre cerró en 3.806,3 kg (S45–S48); diciembre va 1.564,0 kg (S49–S50, sin "sin embolsar").
+    <br>Acumulado S20–S50: 28.477,1 kg · 41,9% uso general. Objetivo semanal: 1.067,2 kg · por día: 213,4 kg.
   </div>
 
   <div class="kpi-grid">
@@ -166,8 +166,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
     </div>
     <div class="kpi-card">
       <div class="lbl">Acumulado total</div>
-      <div class="val" style="color:#1D4856">28.252,6 <span style="font-size:.85rem;color:#BBBBBB">kg</span></div>
-      <div class="sub">S20–S49 (todas cerradas)</div>
+      <div class="val" style="color:#1D4856">28.477,1 <span style="font-size:.85rem;color:#BBBBBB">kg</span></div>
+      <div class="sub">S20–S50 (S50 en curso)</div>
     </div>
     <div class="kpi-card">
       <div class="lbl">% uso S49</div>
@@ -177,7 +177,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
     <div class="kpi-card">
       <div class="lbl">% uso general</div>
       <div class="val">41,9 <span style="font-size:.85rem;color:#BBBBBB">%</span></div>
-      <div class="sub">promedio S20–S49</div>
+      <div class="sub">promedio S20–S50</div>
     </div>
   </div>
 
@@ -189,7 +189,7 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
   <div class="card">
     <h2>📆 Evolución mensual — kg producidos totales</h2>
     <div class="chart-wrap"><canvas id="chartMensual"></canvas></div>
-    <div style="font-size:0.75rem;color:#BBBBBB;margin-top:10px;">Fuente: pestaña "análisis mensual" de la planilla Trucha (suma de Tiras + cortes + tiras unidas + cubos por mes; no incluye "sin embolsar"). Las semanas van de lunes a sábado y no calzan justo con el calendario, así que cada mes agrupa una cantidad distinta: Mayo 3 semanas (S20–S22), Junio 4 (S23–S26), Julio 5 (S27–S31) — S31 cerró el 01/08, así que Julio ya está completo —, Agosto 4 (S32–S35) — S35 cerró el 29/08, así que Agosto también está completo — y Septiembre 5 (S36–S40) — S40 (28/09–03/10) cuenta entera para septiembre, como en la planilla — y Octubre arranca con S41 (05–10/10, cerrada), S42 (12–17/10, cerrada), S43 (19–24/10, cerrada) y S44 (26–31/10, cerrada), así que Octubre también está completo. Noviembre arranca con S45 (02–07/11, cerrada), S46 (09–14/11, cerrada), S47 (16–21/11, cerrada) y S48 (23–28/11, cerrada). Diciembre arranca con S49 (30/11–05/12, cerrada; va entera a diciembre, como en la planilla).</div>
+    <div style="font-size:0.75rem;color:#BBBBBB;margin-top:10px;">Fuente: pestaña "análisis mensual" de la planilla Trucha (suma de Tiras + cortes + tiras unidas + cubos por mes; no incluye "sin embolsar"). Las semanas van de lunes a sábado y no calzan justo con el calendario, así que cada mes agrupa una cantidad distinta: Mayo 3 semanas (S20–S22), Junio 4 (S23–S26), Julio 5 (S27–S31) — S31 cerró el 01/08, así que Julio ya está completo —, Agosto 4 (S32–S35) — S35 cerró el 29/08, así que Agosto también está completo — y Septiembre 5 (S36–S40) — S40 (28/09–03/10) cuenta entera para septiembre, como en la planilla — y Octubre arranca con S41 (05–10/10, cerrada), S42 (12–17/10, cerrada), S43 (19–24/10, cerrada) y S44 (26–31/10, cerrada), así que Octubre también está completo. Noviembre arranca con S45 (02–07/11, cerrada), S46 (09–14/11, cerrada), S47 (16–21/11, cerrada) y S48 (23–28/11, cerrada). Diciembre arranca con S49 (30/11–05/12, cerrada; va entera a diciembre, como en la planilla) y S50 (07–12/12, en curso).</div>
   </div>
 
   <div class="card">
@@ -225,7 +225,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
         <option value="26">S46 — 09–14/11</option>
         <option value="27">S47 — 16–21/11</option>
         <option value="28">S48 — 23–28/11</option>
-        <option value="29" selected>S49 — 30/11–05/12</option>
+        <option value="29">S49 — 30/11–05/12</option>
+        <option value="30" selected>S50 — 07–12/12 (en curso)</option>
       </select>
     </h2>
     <div class="chart-wrap"><canvas id="chartDiario"></canvas></div>
@@ -265,7 +266,8 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
         <option value="26">S46 — 09–14/11</option>
         <option value="27">S47 — 16–21/11</option>
         <option value="28">S48 — 23–28/11</option>
-        <option value="29" selected>S49 — 30/11–05/12</option>
+        <option value="29">S49 — 30/11–05/12</option>
+        <option value="30" selected>S50 — 07–12/12 (en curso)</option>
       </select>
     </h2>
     <div class="table-wrap"><table id="tablaDetalle"></table></div>
@@ -1737,9 +1739,9 @@ footer { text-align: center; color: #BBBBBB; font-size: 0.76rem; padding: 20px 0
       <br><strong>Prom. salidas/sem</strong> y <strong>Semanas de stock</strong>: promedio de salidas a franquicias por semana (S27–S36, las 10 semanas cerradas) y cuántas semanas dura el stock actual a ese ritmo. Menos de 1 semana = riesgo de faltante próximo; más de 8 semanas = posible sobre-stock.
     -->
     <div class="alerta">
-      ⚠️ <strong>Pedido a CP vs. entregado por CP vs. salidas reales a franquicias</strong> (10 productos del CP). Fuentes: "Producción CP" (OCT 26, NOV 26 y DIC 26; DIC 26 releída 07/12) y salidas TOTVS al 07/12 (último movimiento 07/12, día en curso). S39 a S45 siguen abiertas hasta que Debo confirme el cierre; S47 cerrada el 25/11. S48 (24–30/11, 1er bloque de DIC 26) cerrada el 07/12: 674/953 u (70,7%). S49 (01–07/12) en curso, 2do bloque de DIC 26: 564/1.244 u entregadas (45,3%; Pasta de Honey, Pollo, Salsa Naranja y Tamago todavía sin cargar); salidas 875 u.
+      ⚠️ <strong>Pedido a CP vs. entregado por CP vs. salidas reales a franquicias</strong> (10 productos del CP). Fuentes: "Producción CP" (OCT 26, NOV 26 y DIC 26; DIC 26 releída 08/12) y salidas TOTVS al 08/12 (último movimiento 07/12). S39 a S45 siguen abiertas hasta que Debo confirme el cierre; S47 cerrada el 25/11. S48 (24–30/11, 1er bloque de DIC 26) cerrada el 07/12: 674/953 u (70,7%). S49 (01–07/12) en curso, 2do bloque de DIC 26: 564/1.244 u entregadas (45,3%; Pasta de Honey, Pollo, Salsa Naranja y Tamago todavía sin cargar); salidas 1.002 u.
       <br><strong>% Pedido / Salidas</strong>: 100% = pedido calibrado · &lt;70% pedido corto (riesgo de faltante) · &gt;130% sobre-pedido.
-      <br><strong>Stock actual</strong>: foto TOTVS al 07/12 (CD + CP + Mirizi). <strong>Semanas de stock</strong>: stock ÷ promedio de salidas S27–S36 · &lt;1 riesgo de faltante · &gt;8 sobre-stock.
+      <br><strong>Stock actual</strong>: foto TOTVS al 08/12 (CD + CP + Mirizi). <strong>Semanas de stock</strong>: stock ÷ promedio de salidas S27–S36 · &lt;1 riesgo de faltante · &gt;8 sobre-stock.
     </div>
 
     <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
@@ -2225,7 +2227,14 @@ const WEEKS = [
   { label:"S49", dateRange:"30/11–05/12", isPartial:false, total:1512.13,
     daily:[255.17,254.79,247.595,275.3,285.56,193.715],
     dailyByProd:{ "Tiras":[26.95,24.5,26.95,42.875,34.3,20.825], "cortes":[24,14.2,14.2,12,15,15.6], "tiras rotas":[41.16,61.25,64.435,56.84,58.8,62.72], "tiras unidas x2":[34.3,63.7,51.45,56.84,72.52,35.77], "cubos":[32.76,91.14,70.56,76.02,78.96,58.8], "sin embolsar":[96,0,20,30.725,25.98,0] },
-    entradaBandejasDia:[44,25,44,42,38,30], activeDaysCount:6 }
+    entradaBandejasDia:[44,25,44,42,38,30], activeDaysCount:6 },
+  // S50 (07–12/12) — 08/12: pestaña s50 (gviz, texto Chrome). Lunes 07/12: 40 cajas (600 kg); tiras 11,08 bandejas (27,13 kg),
+  // cortes 11,08 (22,15), tiras rotas 11 (53,9), tiras unidas x2 11,05 (54,145), cubos 16 (67,2) → 224,5 kg, sin "sin embolsar"
+  // (= "KG TOTALES" del sheet 224,5; 37,42% uso). Martes 08/12 en adelante sin carga. isPartial:true.
+  { label:"S50", dateRange:"07–12/12", isPartial:true, total:224.52875,
+    daily:[224.52875,0,0,0,0,0],
+    dailyByProd:{ "Tiras":[27.13375,0,0,0,0,0], "cortes":[22.15,0,0,0,0,0], "tiras rotas":[53.9,0,0,0,0,0], "tiras unidas x2":[54.145,0,0,0,0,0], "cubos":[67.2,0,0,0,0,0], "sin embolsar":[0,0,0,0,0,0] },
+    entradaBandejasDia:[40,0,0,0,0,0], activeDaysCount:1 }
 ];
 
 // 29/09 (pedido de Debo): desde S39 el sheet separa "tiras rotas" y "tiras unidas x2" — se muestran como
@@ -2367,7 +2376,8 @@ const MESES_TRUCHA = [
   // 155 cajas = 2.325 kg.
   // 05/12: + viernes 04/12 (259,58 kg embolsados, 38 cajas = 570 kg) → 1.145,71 kg (= "KG TOTALES" del sheet 1.145,7). Entrada 2.895 kg.
   // 07/12: S49 cerrada — + sábado 05/12 (193,72 kg, 30 cajas = 450 kg) → 1.339,43 kg (= "KG TOTALES" del sheet 1.339,4). Entrada 3.345 kg.
-{ label:"Diciembre", total:1339.425, entrada:3345, semanas:"S49", cantSemanas:1, isPartial:true }
+  // 08/12: + S50 en curso (07–12/12, entera en diciembre): lunes 07/12 224,53 kg (40 cajas = 600 kg) → 1.563,95 kg, entrada 3.945 kg.
+{ label:"Diciembre", total:1563.95375, entrada:3945, semanas:"S49–S50", cantSemanas:2, isPartial:true }
 ];
 new Chart(document.getElementById("chartMensual").getContext("2d"), {
   type:"bar",
@@ -2398,7 +2408,7 @@ function initDiario(wi) {
   });
 }
 document.getElementById("selDiario").addEventListener("change", function(){ initDiario(+this.value); });
-initDiario(29);
+initDiario(30);
 
 function buildTabla(wi) {
   const w = WEEKS[wi];
@@ -2426,7 +2436,7 @@ function buildTabla(wi) {
   t.innerHTML = h;
 }
 document.getElementById("selTabla").addEventListener("change", function(){ buildTabla(+this.value); });
-buildTabla(29);
+buildTabla(30);
 
 // ═══════════════════════════ LANGOSTINO ══════════════════════════════
 // ═══════════════════════ CALCULADORA DE INSUMOS (RECETAS) ═══════════════════════
@@ -3491,10 +3501,13 @@ const CUMPL_WEEKS = [
   // 07/12: DIC 26 releída (gviz, Chrome) — Pedido sin cambios (1.244 u). Entregado arranca: Corte 28, Cubos 18, Langostinos 204,
   // Reducción 153, Tira 56, Vinagreta 105 (Pasta Honey, Pollo, Salsa Naranja y Tamago todavía vacíos) → 564 / 1.244 u (45,3%).
   // Salidas con "salidas al 071226.xml": 01–04/12 coinciden al u (768) + 07/12 107 u (export de las 11:24, día en curso) → 875 u.
+  // 08/12: DIC 26 releída (gviz, Chrome) — 2do bloque sin cambios (Pedido 1.244, Entregado 564 por producto igual). Salidas con
+  // "salidas al 081226.xml": 01–04/12 coinciden al u (768); 07/12 completo 107→234 u → 1.002 u. 08/12 todavía sin movimientos.
+  // 3er bloque "8/12/2026 al 14/12" (S50) con Pedido pero sin Entregado → no se agrega todavía.
   { label:"S49", dateRange:"01–07/12", isPartial:true,
     pedido:   { "CORTE DE TRUCHA":79, "CUBOS DE TRUCHA":20, "LANGOSTINOS REBOZADOS":250, "PASTA DE HONEY":55, "POLLO TERIYAKI":125, "REDUCCIÓN DE TERIYAKI":245, "SALSA NARANJA Y MIEL":60, "TAMAGO":125, "TIRA DE TRUCHA":125, "VINAGRETA":160 },
     entregado:{ "CORTE DE TRUCHA":28, "CUBOS DE TRUCHA":18, "LANGOSTINOS REBOZADOS":204, "PASTA DE HONEY":0, "POLLO TERIYAKI":0, "REDUCCIÓN DE TERIYAKI":153, "SALSA NARANJA Y MIEL":0, "TAMAGO":0, "TIRA DE TRUCHA":56, "VINAGRETA":105 },
-    salidas:  { "CORTE DE TRUCHA":56, "CUBOS DE TRUCHA":34, "LANGOSTINOS REBOZADOS":175, "PASTA DE HONEY":35, "POLLO TERIYAKI":64, "REDUCCIÓN DE TERIYAKI":101, "SALSA NARANJA Y MIEL":40, "TAMAGO":176, "TIRA DE TRUCHA":70, "VINAGRETA":124 } }
+    salidas:  { "CORTE DE TRUCHA":64, "CUBOS DE TRUCHA":40, "LANGOSTINOS REBOZADOS":199, "PASTA DE HONEY":40, "POLLO TERIYAKI":76, "REDUCCIÓN DE TERIYAKI":111, "SALSA NARANJA Y MIEL":43, "TAMAGO":210, "TIRA DE TRUCHA":80, "VINAGRETA":139 } }
 ];
 // 02/11 (a pedido de Debo): se aplican los pedidos revisados del sheet OCT 26 — S40 Pollo 100→58, Tamago 210→150;
 // S41 Tamago 210→111, Tira 110→95; S42 Langostinos 250→215, Tamago 150→130, Vinagreta 153→59; S43 Pasta Honey 45→33.
@@ -3847,10 +3860,13 @@ const CUMPL_FRANQUICIAS_MES = {
 // 07/12: "stock al 071226.xml" (CD+CP, sucursal 010101) + "stock externo al 071226.xml" (MI, sucursal 010102: Cubos 179,
 // Tamago 2). Script validado reproduciendo la carga del 05/12. Corte 35→33, Cubos 238→234, Langostinos 122→218 (CP 107),
 // Pasta Honey 41→39, Pollo 113→108, Reducción 427→421, Salsa Naranja 16→14, Tamago 89→88, Tira 3→45, Vinagreta 185→236 (CP 53).
+// 08/12: "stock al 081226.xml" (CD+CP) + "stock externo 081226.xml" (MI, sucursal 010102: Cubos 179, Tamago 2). Script validado
+// reproduciendo la carga del 07/12. Corte 33→40, Cubos 234→235, Langostinos 218→149, Pasta Honey 39→52, Pollo 108→199,
+// Reducción 421→464, Salsa Naranja 14→7, Tamago 88→82, Tira 45→37, Vinagreta 236→186.
 const CUMPL_STOCK = {
-  "CORTE DE TRUCHA":33, "CUBOS DE TRUCHA":234, "LANGOSTINOS REBOZADOS":218, "PASTA DE HONEY":39,
-  "POLLO TERIYAKI":108, "REDUCCIÓN DE TERIYAKI":421, "SALSA NARANJA Y MIEL":14, "TAMAGO":88,
-  "TIRA DE TRUCHA":45, "VINAGRETA":236
+  "CORTE DE TRUCHA":40, "CUBOS DE TRUCHA":235, "LANGOSTINOS REBOZADOS":149, "PASTA DE HONEY":52,
+  "POLLO TERIYAKI":199, "REDUCCIÓN DE TERIYAKI":464, "SALSA NARANJA Y MIEL":7, "TAMAGO":82,
+  "TIRA DE TRUCHA":37, "VINAGRETA":186
 };
 
 // Pedido/Entregado MENSUAL por producto, ene–ago 2026 (fuente: "Producción CP", pestañas JULIO 26 y
